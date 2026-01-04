@@ -4,7 +4,7 @@
 # 🌌 QuantumMatrix Simulator
 **Next-Generation Browser-Based Quantum Computing Interface**
 
-![Quantum Matrix Banner](https://capsule-render.vercel.app/render?type=soft&color=00FF41&height=120&section=header&text=QUANTUM%20MATRIX&fontSize=70&animation=fadeIn&fontColor=ffffff)
+# <code><span style="color:#00FF41">QUANTUM_MATRIX_SIMULATOR</span></code>
 
 [![Angular](https://img.shields.io/badge/Angular_18-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
