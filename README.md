@@ -4,8 +4,6 @@
 # 🌌 QuantumMatrix Simulator
 **Next-Generation Browser-Based Quantum Computing Interface**
 
-# <code><span style="color:#00FF41">QUANTUM_MATRIX_SIMULATOR</span></code>
-
 [![Angular](https://img.shields.io/badge/Angular_18-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Quantum](https://img.shields.io/badge/Quantum-Qiskit_Export-612CC1?style=for-the-badge&logo=qiskit&logoColor=white)](#)
